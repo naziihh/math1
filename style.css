@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*
+==================
+fonts
+==================
+*/
+
+@font-face {
+    font-family:"vazir";
+    src: url("../font/vazir-font-v16.1.0/Vazir-Bold.woff2") format("woff"),
+         url("../font/vazir-font-v16.1.0/Vazir-Bold.woff2")  format("woff2"),
+         url("../font/vazir-font-v16.1.0/Vazir-Bold.ttf") format("truetype");
+
+}
+
+:root{
+        --ff-primary: "vazir", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-family: vazir;
+}
+.backg {
+    height: 100vh;
+    background: url(../img/7145c3bb519f3_337556.png!bw700) center/cover no-repeat fixed;
+    position: relative;
+}
+.container {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: white;
+    transform: translate(-50%, -50%);
+    text-align: center; 
+}
+h1 {
+    color: #0c0608;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* استایل پایه دکمه‌ها */
+.btn {
+    display: inline-block;
+    padding: 18px 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid; /* خط دور دکمه */
+    border-radius: 10px; /* حاشیه گرد */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    min-width: 400px;
+    outline: #e9968d;
+    outline-offset: 3px;
+}
+
+
+/* دکمه دوم */
+.btn-2 {
+    background-color: #e56b6f;
+/*border: 2px solid #e56b6f;*/
+    color: white;
+    outline: 4px solid #5d2e46;
+}
+
+.btn-2:hover {
+    background-color: #e88873;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px #e88873;
+    outline: 4px solid #e0ac9d;
+}
+
+/* افکت کلیک (ripple) بدون opacity */
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+    }
+}
+
+/* استایل برای موج ایجاد شده */
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+    pointer-events: none;
+}
+/* استایل‌های کلی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* کانتینر اصلی */
+.floating-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    perspective: 1200px;
+}
+ 

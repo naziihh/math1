@@ -1,0 +1,513 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*
+==================
+fonts
+==================
+*/
+
+@font-face {
+    font-family:"vazir";
+    src: url("../font/vazir-font-v16.1.0/Vazir-Bold.woff2") format("woff"),
+         url("../font/vazir-font-v16.1.0/Vazir-Bold.woff2")  format("woff2"),
+         url("../font/vazir-font-v16.1.0/Vazir-Bold.ttf") format("truetype");
+
+}
+
+
+/*
+===================
+Variables
+===================
+*/
+
+:root {
+    --clr-primary: #6e0d25;
+    --clr-primary-light: #fcb9b2;
+    --clr-grey-1: #bb9457;
+    --clr-grey-5: #617d98;
+    --clr-grey-10:#ffffb3;
+    --clr-white: #fff;
+    --ff-primary: "vazir", sans-serif;
+    --radius: 0.5rem;
+    --transition: all 0.3s linear;
+}
+
+
+
+body {
+    font-family: var(--ff-primary);
+    background: var(--clr-white);
+    color: var(--clr-grey-1);
+    text-align: right;
+    font-size: 1rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+h1 {
+    font-size: 1.75rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h4 {
+    font-size: 1rem;
+}
+
+
+
+@media screen and (min-width: 800px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    h4 {
+        font-size: 1.25rem;
+    }
+}
+
+
+
+.btn {
+    background: var(--clr-primary);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius);
+    color: var(--clr-white);
+    transition: var(--transition);
+    display: inline-block;
+}
+
+.btn:hover {
+    background: var(--clr-primary-light);
+    color: var(--clr-primary);
+}
+
+.clearfix::after,
+.clearfix::before {
+    content: "";
+    clear: both;
+    display: block;
+}
+
+.section-center {
+    padding: 4rem 0;
+    width: 85vw;
+    margin: 0 auto;
+    max-width: 1170px;
+}
+
+@media screen and (min-width: 992px) {
+    .section-center {
+        width: 95vw;
+    }
+}
+
+.section-title h2 {
+    color: var(--clr-primary);
+}
+
+.section-title {
+    margin-bottom: 2rem;
+}
+
+
+
+/*
+===================
+Animation
+===================
+*/
+@keyframes bounce {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes slideFromTop {
+    0%{
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideFromBottom {
+    0%{
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/*
+===================
+Header
+===================
+*/
+.header {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(../img/pngtree-cute-hand-drawn-style-mathematics-education-pink-background-picture-image_1176713.jpg) center/cover no-repeat fixed;
+    position: relative;
+}
+
+.banner {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: white;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.banner h1 {
+    color: var(--clr-grey-1);
+    margin-bottom: 2rem;
+    animation: slideFromTop 2s ease-in-out 1;
+}
+
+.banner h2 {
+    color: var(--clr-white);
+    margin-bottom: 3rem;
+    animation: slideFromBottom 2s ease-in-out 1;
+}
+
+.btn-banner {
+    font-size: 1.25rem;
+    outline: 0.125rem solid var(--clr-primary);
+    outline-offset: 0.25rem;
+    padding: 0.75rem 1.25rem;
+    animation: slideFromBottom 2s linear 1;
+    display: inline-block;
+}
+
+
+
+/* content divider */
+.content-divider {
+    height: 0.5rem;
+    background: linear-gradient(
+        to left,
+        var(--clr-primary),
+        var(--clr-primary-light),
+        var(--clr-primary)
+    );
+}
+
+
+/*
+===================
+body
+===================
+*/
+.about-img,
+.about-info {
+    padding: 2rem 0;
+}
+
+.about-picture-container {
+    background: var(--clr-primary-light);
+    max-width: 30rem;
+    border: 0.3rem solid var(--clr-primary);
+    border-radius: var(--radius);
+    overflow: hidden;    
+}
+
+.about-picture {
+    transition: var(--transition);
+}
+
+.about-picture-container:hover .about-picture {
+    opacity: 0.5;
+    transform: scale(1.2);
+}
+
+.about-text {
+    color: var(--clr-grey-5);
+}
+
+.about-btn {
+    margin-top: 1.5rem;
+}
+
+@media screen and (min-width: 992px) {
+    .about-img {
+        float: right;
+        width: 35%;
+    }
+
+    .about-info {
+        float: left;
+        width: 50%;
+    }
+}
+
+.keyme{
+    font-size: 1.25rem;
+    outline: 0.125rem solid var(--clr-primary);
+    outline-offset: 0.25rem;
+    padding: 0.75rem 1.25rem;
+    animation: slideFromBottom 2s linear 1s;
+    display: inline-block; 
+    float: left; 
+    margin-top: 1.25rem;
+    background: var(--clr-primary);
+    border-radius: var(--radius);
+    color: var(--clr-white);
+    transition: var(--transition);
+    }
+
+
+/*
+===================
+Footer
+===================
+*/
+
+.footer {
+    background:#3b3b3b;
+    text-align: center;
+    color: var(--clr-white);
+}
+
+
+.footer-text {
+    font-size: 1rem;
+    direction: rtl;
+    color: #f5f5f5;
+}
+
+.company {
+    color:var(--clr-grey-10) ;
+    font-size: 1.3rem;
+}
+
+
+/*
+=============
+gamas image
+=============
+*/
+
+.math-games {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.math-games-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+
+.math-games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+
+
+.math-game-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.math-game-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15); 
+}
+
+.math-game-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.math-game-thumb {
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+}
+
+.math-game-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.math-game-info {
+  padding: 1rem;
+}
+
+.math-game-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.math-game-desc {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+
+@media (max-width: 600px) {
+  .math-games {
+    padding: 1rem;
+  }
+
+  .math-games-title {
+    font-size: 1.6rem;
+  }
+
+  .math-game-thumb {
+    height: 120px;
+  }
+}
+
+/*
+============
+timss.ltml
+============
+*/
+
+
+
+.body {
+  background-image: url('../img/nody-والپیپر-پس-زمینه-پروفایل-با-موضوع-ریاضی-با-کیفیت--1718227825.jpg'); 
+  font-family: var(--ff-primary);
+  background-size: cover; 
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+.content {
+  background-color:white; 
+  border: 3px solid #415d43; 
+  padding: 20px;
+  margin: 50px auto;
+  width: 80%; 
+  text-align: right;
+  font-size: 20px;
+  border-radius: 10px; 
+}
+
+.h3-timss{
+text-align: right;
+color: #dda15e;
+}
+
+.h2-timss{
+    text-align: center;
+    color: #111d13;
+    
+}
+
+.pa{
+    margin-bottom: 25px;
+    margin-top: 30px;
+}
+
+
+.dropbtn {
+  background-color:#588157;
+  color: white;
+  padding: 18px 30px;
+  font-size: 20px;
+  border:3px solid #344e41;
+  font-family: var(--ff-primary);
+   border-radius: var(--radius);
+}
+
+.dropdown {
+  display: inline-block;
+  margin: 70px;
+}
+
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: block;
+}
+
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.dropdown:hover .dropbtn {
+  background-color: #386641;
+}
+
+.dropdown-contatier{
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+    margin-top: 15px; 
+}

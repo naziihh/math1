@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آموزش ریاضی - توان </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style2.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="icon" type="imag" href="../img/Math.png">
+</head>
+<body>
+    <div class="container">
+        <header class="header-box">
+            <div class="math-icon left">∑</div>
+            <h1>آموزش ریاضی - عملیات توان </h1>
+            <p>خلاصه‌ای جامع از قوانین توان و نماد علمی به همراه مثال‌های کاربردی</p>
+            <div class="math-icon right">∫</div>
+        </header>
+        
+        <div class="content-box" id="section1">
+            <h2 class="section-title"><i class="fas fa-calculator"></i> توان‌های صحیح</h2>
+            <div class="content">
+                <p>توان به ما می‌گوید که یک عدد چند بار در خودش ضرب شده است. اگر \( a \) یک عدد و \( n \) یک عدد صحیح مثبت باشد:</p>
+                
+                <div class="math-formula">
+                    \[a^n = \underbrace{a \times a \times \cdots \times a}_{n \, \text{times}}\]
+                </div>
+                
+                <p>وقتی توان منفی باشد، یعنی عدد باید معکوس شود. در واقع توان منفی به معنای تقسیم مکرر است:</p>
+                
+                <div class="math-formula">
+                    \[a^{-n} = \frac{1}{a^n}\]
+                </div>
+                
+                <div class="example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> مثال:</div>
+                    <p>\[2^3 = 2 \times 2 \times 2 = 8\]</p>
+                    <p>\[2^{-3} = \frac{1}{2^3} = \frac{1}{8}\]</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <div class="content-box" id="section2">
+            <h2 class="section-title"><i class="fas fa-question-circle"></i> چرا \(x^0 = 1\) است؟</h2>
+            <div class="content">
+                <p>برای اثبات این موضوع از یک قانون ساده تقسیم استفاده می‌کنیم. می‌دانیم که هر عدد (غیر صفر) تقسیم بر خودش برابر با 1 است:</p>
+                
+                <div class="math-formula">
+                    \[\frac{x^n}{x^n} = 1\]
+                </div>
+                
+                <p>از طرفی طبق قوانین توان، هنگام تقسیم دو عدد با پایه‌های مساوی، توان‌ها را از هم کم می‌کنیم:</p>
+                
+                <div class="math-formula">
+                    \[\frac{x^n}{x^n} = x^{n-n} = x^0\]
+                </div>
+                
+                <p>بنابراین نتیجه می‌گیریم که:</p>
+                
+                <div class="math-formula">
+                    \[x^0 = 1\]
+                </div>
+                
+                <div class="note">
+                    <div class="note-title"><i class="fas fa-info-circle"></i> توجه:</div>
+                    <p>این رابطه برای \(x \neq 0\) برقرار است. مقدار \(0^0\) تعریف نشده در نظر گرفته می‌شود.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <div class="content-box" id="section3">
+            <h2 class="section-title"><i class="fas fa-plus-minus"></i> جمع، تفریق، ضرب و تقسیم توان‌ها</h2>
+            <div class="content">
+                <h3 style=" margin-top: 20px;">ضرب توان‌ها:</h3>
+                <p>اگر پایه‌ها مساوی باشند: یکی از پایه‌ها را نوشته و توان‌ها را جمع می‌کنیم:</p>
+                
+                <div class="math-formula">
+                    \[a^m \times a^n = a^{m+n}\]
+                    </div>
+                
+                <p>اگر توان‌ها مساوی باشند: پایه‌ها را ضرب کرده و یکی از توان‌ها را می‌نویسیم:</p>
+                
+                <div class="math-formula">
+                    \[a^m \times b^m = (a \times b)^m\]
+                </div>
+                
+                <h3 style=" margin-top: 20px;">تقسیم توان‌ها:</h3>
+                <p>اگر پایه‌ها مساوی باشند: یکی از پایه‌ها را نوشته و توان‌ها را کم می‌کنیم:</p>
+                
+                <div class="math-formula">
+                    \[\frac{a^m}{a^n} = a^{m-n}\]
+                </div>
+                
+                <p>اگر توان‌ها مساوی باشند: پایه‌ها را بر هم تقسیم کرده و یکی از توان‌ها را می‌نویسیم:</p>
+                
+                <div class="math-formula">
+                    \[\frac{a^m}{b^m} = \left(\frac{a}{b}\right)^m\]
+                </div>
+                
+                <h3 style=" margin-top: 20px;">جمع و تفریق توان‌ها:</h3>
+                <p>در توان‌ها قاعده‌ی کلی برای جمع و تفریق وجود ندارد مگر اینکه جملات کاملاً مشابه باشند. در این صورت مانند عبارت‌های جبری با آن‌ها رفتار می‌کنیم.</p>
+                
+                <div class="example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> مثال:</div>
+                    <p>\[3^2 + 3^2 = 2 \times 3^2 = 2 \times 9 = 18\]</p>
+                    <p>\[5^7 \times 5^3 = 5^{7+3} = 5^{10}\]</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <div class="content-box" id="section4">
+            <h2 class="section-title"><i class="fas fa-superscript"></i> توان‌های عدد ۱۰ و نماد علمی</h2>
+            <div class="content">
+                <h3 style=" margin-top: 20px;">توان‌های ۱۰:</h3>
+                <p>\[10^3 = 1,000\]</p>
+                <p>\[10^{-3} = 0.001\]</p>
+                
+                <h3 style=" margin-top: 20px;">نماد علمی:</h3>
+                <p>روشی برای نوشتن عددهای بسیار بزرگ یا بسیار کوچک است. فرم کلی آن به صورت زیر است:</p>
+                
+                <div class="math-formula">
+                    \[a \times 10^n \quad \text{که در آن} \quad 1 \leq a < 10\]
+                </div>
+                
+                <div class="example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> مثال:</div>
+                    <p>عدد ۵,۲۰۰,۰۰۰ در نماد علمی می‌شود: \[5.2 \times 10^6\]</p>
+                    <p>عدد ۰.۰۰۰۴۳ در نماد علمی می‌شود: \[4.3 \times 10^{-4}\]</p>
+                </div>
+                
+            </div>
+        </div>
+        
+        <footer class="footer-box">
+            <p>تمامی مطالب بر اساس تصاویر آموزشی تهیه شده‌اند.</p>
+            <p>طراحی و توسعه با <i class="fas fa-heart" ></i> | مناسب برای آموزش ریاضی دوره متوسطه</p>
+            <p><a href="#"><i class="fas fa-arrow-up"></i> بازگشت به بالای صفحه</a></p>
+        </footer>
+    </div>
+    
+    <script>
+        // فعال کردن فرمول‌های ریاضی با MathJax
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            },
+            startup: {
+                ready: function() {
+                    MathJax.startup.defaultReady();
+                    console.log('MathJax is ready');
+                }
+            }
+        };
+        
+        // اضافه کردن انیمیشن هنگام اسکرول
+        document.addEventListener('DOMContentLoaded', function() {
+            const contentBoxes = document.querySelectorAll('.section');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            contentBoxes.forEach(section => {
+                box.style.opacity = 0;
+                box.style.transform = 'translateY(20px)';
+                box.style.transition = 'opacity 0.5s, transform 0.5s';
+                observer.observe(box);
+            });
+        });
+    </script>
+</body>
+</html>
+
+

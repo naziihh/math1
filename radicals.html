@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آموزش ریاضی - رادیکال و جذر</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style2.css">
+    <link rel="icon" type="imag" href="../img/Math.png">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header-box">
+            <div class="math-icon left">√</div>
+            <h1>آموزش ریاضی - رادیکال و جذر</h1>
+            <p>خلاصه‌ای جامع از قوانین رادیکال، جذرگیری و عملیات روی رادیکال‌ها</p>
+            <div class="math-icon right">∛</div>
+        </header>
+        
+        <!-- بخش 1: مفهوم رادیکال و جذر گرفتن -->
+        <div class="content-box" id="section1">
+            <h2 class="section-title"><i class="fas fa-square-root-alt"></i> مفهوم رادیکال و جذر گرفتن </h2>
+            <div class="content">
+                <p>جذر گرفتن به زبان ساده یعنی پیدا کردن عددی که اگر آن را در خودش ضرب کنیم، عدد زیر رادیکال به دست بیاید. نماد رادیکال به صورت \( \sqrt{x} \) نشان داده می‌شود.</p>
+                
+                <p>برای پیدا کردن \( \sqrt{49} \), از خودمان می‌پرسیم چه عددی در خودش ضرب شود برابر \( 49 \) می‌شود؟</p>
+                
+                <div class="math-formula">
+                    \[7 \times 7 = 49 \implies \sqrt{49} = 7\]
+                </div>
+            </div>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <!-- بخش 2: جمع و تفریق رادیکال ها -->
+        <div class="content-box" id="section2">
+            <h2 class="section-title"><i class="fas fa-plus-circle"></i> جمع و تفریق رادیکال‌ها </h2>
+            <div class="content">
+                <p>برای جمع یا تفریق رادیکال‌ها، باید به یک قانون مهم دقت کنیم: <strong>رادیکال‌ها باید کاملاً مشابه باشند.</strong> یعنی هم عدد زیر رادیکال و هم فرجه (عددی که کوچک بالای رادیکال نوشته می‌شود) باید یکی باشند. در این صورت، فقط اعداد پشت رادیکال (ضریب‌ها) را با هم جمع یا تفریق می‌کنیم.</p>
+                
+                <h3 class="sub-title">قوانین:</h3>
+                <p>اگر رادیکال‌ها مشابه بودند:</p>
+                
+                <div class="math-formula">
+                    \[a\sqrt{x} + b\sqrt{x} = (a + b)\sqrt{x}\]
+                </div>
+                
+                <div class="math-formula">
+                    \[a\sqrt{x} - b\sqrt{x} = (a - b)\sqrt{x}\]
+                </div>
+                
+                <p>اگر رادیکال‌ها مشابه نبودند، نمی‌توانیم آن‌ها را با هم ساده کنیم.</p>
+                
+                <div class="example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> مثال:</div>
+                    <p>\[5\sqrt{3} + 2\sqrt{3} = (5 + 2)\sqrt{3} = 7\sqrt{3}\]</p>
+                    <p>\[8\sqrt{5} - 3\sqrt{5} = 5\sqrt{5}\]</p>
+                    <p>اما عبارت \(3\sqrt{5} + 2\sqrt{3}\) به ساده‌تر نمی‌شود، چون اعداد زیر رادیکال متفاوت هستند.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <!-- بخش 3: ضرب و تقسیم رادیکال‌ها -->
+        <div class="content-box" id="section3">
+            <h2 class="section-title"><i class="fas fa-times-circle"></i> ضرب و تقسیم رادیکال‌ها 
+            </h2>
+            <div class="content">
+                <p>در ضرب و تقسیم، برخلاف جمع و تفریق، نیازی نیست که اعداد زیر رادیکال یکی باشند. تنها شرط این است که فرجه‌های رادیکال با هم برابر باشند.</p>
+                
+                <h3 class="sub-title">قوانین ضرب:</h3>
+                <p>اعداد بیرون در هم، و اعداد زیر رادیکال هم در هم ضرب می‌شوند.</p>
+                <div class="math-formula">
+                    \[\sqrt{a} \times \sqrt{b} = \sqrt{a \times b}\]
+                </div>
+                
+                <div class="example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> مثال ضرب:</div>
+                    <p>\[\sqrt{2} \times \sqrt{8} = \sqrt{16} = 4\]</p>
+                </div>
+                
+                <h3 class="sub-title">قوانین تقسیم:</h3>
+                <p>می‌توانیم دو رادیکال جداگانه را زیر یک رادیکال بزرگ بریدم و تقسیم کنیم:</p>
+                
+                <div class="math-formula">
+                    \[\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}}\]
+                </div>
+                
+                <div class="example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> مثال تقسیم:</div>
+                    <p>\[\frac{\sqrt{50}}{\sqrt{2}} = \sqrt{\frac{50}{2}} = \sqrt{25} = 5\]</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <!-- بخش 4: ریشه‌گیری و تفاوت فرجه ۲ و ۳ -->
+        <div class="content-box" id="section4">
+            <h2 class="section-title"><i class="fas fa-cube"></i> ریشه‌گیری و تفاوت فرجه ۲ و ۳</h2>
+            <div class="content">
+                <p>ریشه‌گیری یعنی حل کردن معادلاتی مثل \( x^n = a \)، بسته به اینکه توان (n) زوج باشد یا فرد، تعداد جواب‌ها متفاوت است.</p>
+                
+                <h3 class="sub-title">حالت اول: فرجه ۲ (ریشه دوم)</h3>
+                <p>وقتی می‌خواهیم ریشه دوم یک عدد مثبت مثل 9 را پیدا کنیم، دو عدد وجود دارند که مربع آن‌ها برابر 9 می‌شود: 3 و -3.</p>
+                
+                <div class="math-formula">
+                    \[(3)^2 = 9\]
+                    \[(-3)^2 = 9\]
+                </div>
+                
+                <p>پس ریشه‌های دوم عدد ۹ عبارتند از: \(\sqrt{9} = 3\) و \(-\sqrt{9} = -3\).</p>
+                
+                <div class="note">
+                    <div class="note-title"><i class="fas fa-info-circle"></i> نکته مهم:</div>
+                    <p>اعداد منفی ریشه دوم ندارند (در اعداد حقیقی)، چون هیچ عددی در خودش ضرب نمی‌شود که حاصلش منفی شود.</p>
+                </div>
+                
+                <h3 class="sub-title">حالت دوم: فرجه ۳ (ریشه سوم)</h3>
+                <ul>
+                    <li>در فرجه‌های فرد، هر عدد فقط و فقط یک ریشه دارد</li>
+                    <li>ریشه سوم یک عدد مثبت، مثبت است</li>
+                    <li>ریشه سوم یک عدد منفی، منفی است</li>
+                </ul>
+                
+                <div class="example">
+                    <div class="example-title"><i class="fas fa-lightbulb"></i> مثال:</div>
+                    <p>ریشه سوم عدد ۸:</p>
+                    <p>\[2 \times 2 \times 2 = 8 \implies \sqrt[3]{8} = 2\]</p>
+                    
+                    <p>ریشه سوم عدد -۲۷:</p>
+                    <p>\[(-3) \times (-3) \times (-3) = -27 \implies \sqrt[3]{-27} = -3\]</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer-box">
+            <p>تمامی مطالب بر اساس تصاویر آموزشی تهیه شده‌اند.</p>
+            <p>طراحی و توسعه با <i class="fas fa-heart" style="color: #ff3399;"></i> | مناسب برای آموزش ریاضی دوره متوسطه</p>
+            <p><a href="#"><i class="fas fa-arrow-up"></i> بازگشت به بالای صفحه</a></p>
+        </footer>
+    </div>
+    
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            },
+            startup: {
+                ready: function() {
+                    MathJax.startup.defaultReady();
+                }
+            }
+        };
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const contentBoxes = document.querySelectorAll('.content-box');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            contentBoxes.forEach(box => {
+                box.style.opacity = 0;
+                box.style.transform = 'translateY(20px)';
+                box.style.transition = 'opacity 0.5s, transform 0.5s';
+                observer.observe(box);
+            });
+        });
+    </script>
+</body>
+</html>
